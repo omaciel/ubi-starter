@@ -4,7 +4,7 @@
 # specific rebuilds. Dependabot's docker file-updater chokes on those tag
 # formats when pinning a digest. Tracking :latest@digest sidesteps the bug
 # while still getting CVE-rebuild PRs (digest changes when Red Hat respins).
-FROM registry.access.redhat.com/ubi8/ubi:latest@sha256:432e88be04b5561187a01fe33429cd2ce7a8408a00f000d8136df368dcab306f
+FROM registry.access.redhat.com/ubi8/ubi:latest@sha256:27bbeae0316ffa318f3ec15ce24a199127d8d02bb208bb09f15f3fbba9bd6ed2
 
 ARG USERNAME=flash
 ARG USER_UID=1000
