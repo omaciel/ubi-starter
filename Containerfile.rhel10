@@ -1,7 +1,7 @@
 # Use RHEL10 UBI as the base image — pinned by digest for reproducibility.
 # Dependabot opens a PR when a new minor ships or the same minor is rebuilt
 # (e.g. for CVE fixes). See .github/dependabot.yml.
-FROM registry.access.redhat.com/ubi10/ubi:10.3@sha256:63cb75cb0df7775e722843be050ed2cbd8dd8871d15dfd759b8c5014a42f62f0
+FROM registry.access.redhat.com/ubi10/ubi:10.3@sha256:ded6adfa7b51d83bb97f5584dca763f72f4a9c3aa2fb3a210f17c3195159ad07
 
 ARG USERNAME=flash
 ARG USER_UID=1000
